@@ -1,5 +1,7 @@
 # Alkebulan — Journal of West and East African Studies
 
+**Live site:** https://alkebula.sub.fyi
+
 A modern, fast, statically generated website for the open-access journal
 **Alkebulan: A Journal of West and East African Studies**, rebuilt from the
 legacy OJS (Open Journal Systems) installation into a **Next.js** application
