@@ -57,6 +57,28 @@ configuration:
 2. Framework preset: **Next.js** (auto-detected).
 3. Build command: `npm run build` · Output: handled automatically.
 
+## Adding a new issue or article
+
+Run the interactive helper and answer the questions:
+
+```bash
+python3 scripts/add_article.py
+```
+
+It asks whether to create a new issue or add to an existing one, collects the
+article metadata (title, authors, abstract, PDF file…), copies the PDF/cover
+into `public/`, and updates `src/lib/content.json`.
+
+Then publish:
+
+```bash
+git add -A && git commit -m "new issue/article" && git push
+npx vercel --prod --yes
+```
+
+(If you connect the GitHub repo to the Vercel project, the push alone is
+enough — Vercel redeploys automatically.)
+
 ## Structure
 
 ```
