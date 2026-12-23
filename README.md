@@ -79,6 +79,22 @@ npx vercel --prod --yes
 (If you connect the GitHub repo to the Vercel project, the push alone is
 enough — Vercel redeploys automatically.)
 
+## Quick start with GitHub Desktop (no terminal needed)
+
+If you have [GitHub Desktop](https://github.com/apps/desktop) on your computer:
+
+1. Ask the repo owner to add you as a collaborator
+   (repo → Settings → Collaborators → Add people)
+2. GitHub Desktop → **File → Clone repository…** → select
+   `akinayturan/alkebula` → Clone
+3. Make your changes (edit files, add PDFs to `public/articles/…`, update
+   `src/lib/content.json`)
+4. Write a summary in the **Commit** box → **Commit to main** →
+   **Push origin**
+5. Tell the owner — publishing takes one command on his side
+   (`npx vercel --prod`). Once the repository is linked to the Vercel
+   project, pushes go live automatically and this last step disappears.
+
 ## Structure
 
 ```
